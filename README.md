@@ -33,3 +33,8 @@ Convert to Grayscale
 Haar Cascade Face Detection  
 Draw Bounding Box  
 Display Output
+
+## 📸 Output
+<p align="center">
+  <img src="ss.png" width="500"/>
+</p>
